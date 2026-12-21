@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF8ED">
+  <meta name="description" content="Explore twenty jars of joy at Sweet Parade. Filter your favourite candy, sour, chocolate, gummy and marshmallow treats.">
+  <title>Shop Candy — Sweet Parade</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/refinements.css">
+</head>
+<body data-page="catalog">
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <img class="hero-doodle-one" src="assets/doodles/wrapped-candy.png" alt="">
+      <img class="hero-doodle-two" src="assets/doodles/cherries.png" alt="">
+      <p class="eyebrow">The candy collection</p>
+      <h1>Find your <em>sweet spot.</em></h1>
+      <p>Twenty jars of joy. Which one is calling your name?</p>
+    </section>
+
+    <section class="catalog-layout" id="catalogue">
+      <aside class="filter-sidebar" aria-label="Candy filters">
+        <div class="filter-title">FILTERS <span class="tiny-star" aria-hidden="true"></span></div>
+        <div class="filter-group">
+          <h3>Price</h3>
+          <label class="check-label"><input class="price-filter" type="checkbox" value="under">Under $10</label>
+          <label class="check-label"><input class="price-filter" type="checkbox" value="10-20">$10 – $20</label>
+          <label class="check-label"><input class="price-filter" type="checkbox" value="20-30">$20 – $30</label>
+          <label class="check-label"><input class="price-filter" type="checkbox" value="30">$30 &amp; above</label>
+        </div>
+        <div class="filter-group">
+          <h3>Flavour</h3>
+          <label class="check-label"><input type="checkbox" data-flavour="Fruity">Fruity</label>
+          <label class="check-label"><input type="checkbox" data-flavour="Sour">Sour</label>
+          <label class="check-label"><input type="checkbox" data-flavour="Chocolatey">Chocolatey</label>
+          <label class="check-label"><input type="checkbox" data-flavour="Mint">Mint</label>
+          <label class="check-label"><input type="checkbox" data-flavour="Mixed">Mixed</label>
+        </div>
+        <div class="filter-group">
+          <h3>Dietary</h3>
+          <label class="check-label"><input class="diet-filter" type="checkbox" value="Gelatin-free">Gelatin-free</label>
+          <label class="check-label"><input class="diet-filter" type="checkbox" value="Gluten-free">Gluten-free</label>
+        </div>
+      </aside>
+
+      <div class="catalog-content">
+        <div class="catalog-toolbar">
+          <div class="category-pills" aria-label="Candy categories">
+            <button class="pill active">All Sweets</button>
+            <button class="pill">Gummies</button>
+            <button class="pill">Sours</button>
+            <button class="pill">Chocolate</button>
+            <button class="pill">Hard Candy</button>
+            <button class="pill">Marshmallows</button>
+          </div>
+          <div class="catalog-controls">
+            <input id="catalog-search" type="search" placeholder="Search sweets…" aria-label="Search candy">
+            <span class="result-count" id="result-count" aria-live="polite">20 SWEETS</span>
+            <select id="sort-select" aria-label="Sort sweets">
+              <option value="featured">Sort by: Bestsellers</option>
+              <option value="low">Price: Low to high</option>
+              <option value="high">Price: High to low</option>
+              <option value="az">Name: A–Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <section class="catalog-gifts" id="gift-collection">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Wrap it with love</p>
+        <h2>Sweets make the sweetest <em>gifts.</em></h2>
+        <p>Choose a keepsake box and add a personal message.</p>
+      </div>
+      <div class="gift-grid" id="catalog-gifts"></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
