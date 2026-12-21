@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "archive_files_compared": 193,
+  "images_decoded": 80,
+  "build": null,
+  "source_entry_sha256": "7e73784590d8654c18fecdc0c890b7b6cd5db0bbb84c0c192d5e747d2eed6e17",
+  "submitted_entry_sha256": "7e73784590d8654c18fecdc0c890b7b6cd5db0bbb84c0c192d5e747d2eed6e17",
+  "cover_source": "desktop.png"
+}

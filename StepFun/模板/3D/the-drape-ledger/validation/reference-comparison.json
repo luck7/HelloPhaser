@@ -1,0 +1,109 @@
+{
+  "viewport": [
+    960,
+    600
+  ],
+  "comparison_crop": [
+    0,
+    70,
+    960,
+    555
+  ],
+  "metric": "mean absolute RGB error, 0-255; reference UI excluded by crop",
+  "exact_frames": {
+    "entrance": [
+      2.04,
+      1.52,
+      2.3
+    ],
+    "cover": [
+      1.31,
+      0.88,
+      1.58
+    ],
+    "unwind": [
+      1.89,
+      1.22,
+      2.37
+    ],
+    "assembly": [
+      1.49,
+      0.97,
+      1.84
+    ],
+    "release": [
+      1.1,
+      0.77,
+      1.45
+    ],
+    "burn": [
+      1.14,
+      0.63,
+      1.49
+    ],
+    "restore": [
+      1.86,
+      1.36,
+      2.19
+    ]
+  },
+  "runtime_autoplay_frames": {
+    "entrance": [
+      39.06,
+      38.31,
+      39.67
+    ],
+    "cover": [
+      1.31,
+      0.89,
+      1.58
+    ],
+    "unwind": [
+      1.89,
+      1.22,
+      2.37
+    ],
+    "assembly": [
+      1.49,
+      0.97,
+      1.84
+    ],
+    "release": [
+      1.1,
+      0.77,
+      1.45
+    ],
+    "burn": [
+      1.14,
+      0.63,
+      1.49
+    ],
+    "restore": [
+      1.87,
+      1.37,
+      2.2
+    ]
+  },
+  "interaction_tests": {
+    "direct_book_click": "passed",
+    "manual_camera_takeover": "passed",
+    "end_spell": "passed",
+    "autoplay_exit_and_replay": "passed",
+    "full_autoplay_seconds_headless": 31.97,
+    "target_autoplay_seconds": 30.8,
+    "reader_cover_plus_eight_plates": "passed",
+    "reader_previous_next_and_cast": "passed",
+    "sound_default_muted_and_toggle": "passed",
+    "floor_click_pathfinding": "passed",
+    "seven_destinations": "passed",
+    "upper_archive_roundtrip": "passed",
+    "mobile_joystick": "passed",
+    "mobile_book_tap": "passed",
+    "mobile_horizontal_overflow": false,
+    "console_errors": 0
+  },
+  "known_differences": [
+    "The supplied autoplay trajectory starts from a slightly wider camera than spec/entrance.json; free exploration uses the exact entrance camera.",
+    "Headless Chromium used SwiftShader software WebGL and rendered slowly. The clock is driven by real elapsed time, but smooth playback requires hardware acceleration."
+  ]
+}

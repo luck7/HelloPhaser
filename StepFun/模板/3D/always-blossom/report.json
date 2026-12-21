@@ -1,0 +1,109 @@
+{
+  "environment": {
+    "browserVersion": "158.0.8127.88"
+  },
+  "flow": "passed",
+  "images": {
+    "desktop/01-cover.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/02-flower-bar.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/03-four-lines.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/04-stems-in-flight.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/05-film-at-back.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/06-film-crossing.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/07-twine-bow.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/08-finished.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "desktop/09-export.png": {
+      "differentPixels": 0,
+      "totalPixels": 919011,
+      "exact": true
+    },
+    "desktop/10-rotated.png": {
+      "differentPixels": 0,
+      "totalPixels": 1147440,
+      "exact": true
+    },
+    "mobile/01-cover.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/02-flower-bar.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/03-four-lines.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/04-stems-in-flight.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/05-film-at-back.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/06-film-crossing.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/07-twine-bow.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/08-finished.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    },
+    "mobile/09-export.png": {
+      "differentPixels": 0,
+      "totalPixels": 269991,
+      "exact": true
+    },
+    "mobile/10-rotated.png": {
+      "differentPixels": 0,
+      "totalPixels": 314400,
+      "exact": true
+    }
+  },
+  "allImagesExact": true
+}

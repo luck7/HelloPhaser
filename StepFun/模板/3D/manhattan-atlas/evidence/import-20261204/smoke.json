@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "desktop": {
+    "brokenImages": [],
+    "canvases": [
+      {
+        "height": 590,
+        "width": 1265
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      }
+    ],
+    "failedResources": [],
+    "overflow": false,
+    "text": "Borough Atlas\nSkyline\nField atlas\nNYC 04:43\n中文\nNEW YORK CITY · FIELD ATLAS\nManhattan.\n\nAn island between two rivers.\n\nPANORAMIC STUDY\n40°47′ N   73°58′ W\n✥\nExplore the atlas\nScroll through the skyline\n▷\nSky light\n18:00\nTHE ISLAND / SOUTH TO NORTH\nThe field atlas.\n\nFive places on the island. Open a view to walk its streets.\n\n01\nFinancial District\n02\nSoHo\n03\nMidtown\n04\nCentral Park\n05\nHarlem\n40.707° N · 74.011° W\n◇\nWalk inside\nWATERFRONT\nFinancial District\nField notes\n\nFrom the East River, the towers read as a single silhouette. At street level, the grid breaks into narrow, turning streets.\n\nBorough Atlas / New York City\nBack to skyline",
+    "title": "Manhattan — Borough Atlas",
+    "url": "http://127.0.0.1:8777/sites/manhattan-atlas/",
+    "viewport": [
+      1280,
+      720
+    ],
+    "errors": []
+  },
+  "mobile": {
+    "brokenImages": [],
+    "canvases": [
+      {
+        "height": 732,
+        "width": 375
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      },
+      {
+        "height": 150,
+        "width": 300
+      }
+    ],
+    "failedResources": [],
+    "overflow": false,
+    "text": "Borough Atlas\nSkyline\nField atlas\n中文\nNEW YORK CITY · FIELD ATLAS\nManhattan.\n\nAn island between two rivers.\n\nPANORAMIC STUDY\n✥\nExplore the atlas\n▷\n18:00\nTHE ISLAND / SOUTH TO NORTH\nThe field atlas.\n\nFive places on the island. Open a view to walk its streets.\n\nFinancial District\nSoHo\nMidtown\nCentral Park\nHarlem\n40.707° N · 74.011° W\n◇\nWalk inside\nWATERFRONT\nFinancial District\nField notes\n\nFrom the East River, the towers read as a single silhouette. At street level, the grid breaks into narrow, turning streets.\n\nBorough Atlas / New York City\nBack to skyline",
+    "title": "Manhattan — Borough Atlas",
+    "url": "http://127.0.0.1:8777/sites/manhattan-atlas/",
+    "viewport": [
+      390,
+      844
+    ],
+    "errors": []
+  }
+}

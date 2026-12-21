@@ -1,0 +1,24 @@
+{
+  "portrait": {
+    "ready": true,
+    "load_ms": 1818,
+    "fps_headless": 60.3,
+    "horizontal_overflow": false,
+    "joystick_visible": true,
+    "book_tap": true,
+    "reader_horizontal_overflow": false,
+    "console_errors": [],
+    "http_errors": []
+  },
+  "landscape": {
+    "ready": true,
+    "load_ms": 1850,
+    "fps_headless": 60.4,
+    "horizontal_overflow": false,
+    "joystick_visible": true,
+    "book_tap": true,
+    "reader_horizontal_overflow": false,
+    "console_errors": [],
+    "http_errors": []
+  }
+}

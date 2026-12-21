@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "Explore to Bookstand and read ledger",
+    "cover and all eight plates, previous/next",
+    "390x844 reader remains usable",
+    "cast from plate and end spell",
+    "autoplay and exit",
+    "sound on/off",
+    "controls dialog opens/closes"
+  ],
+  "errors": [],
+  "limits": [
+    "Representative desktop and emulated phone checks, no physical device/performance claim"
+  ]
+}

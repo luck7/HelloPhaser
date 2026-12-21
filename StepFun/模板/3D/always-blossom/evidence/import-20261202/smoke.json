@@ -1,0 +1,61 @@
+{
+  "id": "always-blossom",
+  "checks": {
+    "desktop": {
+      "bodyText": "FLORAL ATELIER\nEnter the atelier ↗",
+      "canvases": [
+        {
+          "height": 800,
+          "width": 1280
+        }
+      ],
+      "images": [],
+      "optionalFaviconMissing": false,
+      "overflow": false,
+      "resources": [],
+      "title": "Always Blossom · Floral Atelier",
+      "url": "http://127.0.0.1:8772/sites/always-blossom/",
+      "viewport": [
+        1280,
+        800
+      ]
+    },
+    "media": {
+      "cover": [
+        1280,
+        720
+      ],
+      "decoded": true,
+      "duration": 15,
+      "looped": true,
+      "played": true,
+      "sought": true,
+      "video": [
+        1920,
+        1080
+      ]
+    },
+    "desktop_errors": [],
+    "mobile": {
+      "bodyText": "FLORAL ATELIER\nEnter the atelier ↗",
+      "canvases": [
+        {
+          "height": 844,
+          "width": 390
+        }
+      ],
+      "images": [],
+      "optionalFaviconMissing": false,
+      "overflow": false,
+      "resources": [],
+      "title": "Always Blossom · Floral Atelier",
+      "url": "http://127.0.0.1:8772/sites/always-blossom/",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    "mobile_errors": []
+  },
+  "passed": true
+}

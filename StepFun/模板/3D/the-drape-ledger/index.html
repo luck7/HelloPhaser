@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17130f">
+  <title>The Drape Ledger</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="Interactive 3D tailor's atelier"></canvas>
+
+  <div id="loading" class="loading" role="status" aria-live="polite">
+    <div class="loading-mark">DL</div>
+    <p class="loading-title">The Drape Ledger</p>
+    <p id="loading-status">Opening the workroom</p>
+  </div>
+
+  <header id="chrome" class="chrome">
+    <div class="brand" aria-label="The Drape Ledger">
+      <span class="brand-title">The Drape Ledger</span>
+      <span class="brand-subtitle">An atelier in cloth &amp; light</span>
+    </div>
+    <nav class="top-actions" aria-label="Experience controls">
+      <button id="autoplay" class="glass-button" type="button">Autoplay</button>
+      <button id="end-spell" class="glass-button" type="button" hidden>End spell</button>
+      <button id="explore" class="glass-button" type="button" aria-expanded="false" aria-controls="explore-panel">Explore</button>
+      <button id="controls" class="glass-button" type="button" aria-expanded="false" aria-controls="controls-panel">Controls</button>
+      <button id="sound" class="glass-button sound-button" type="button" aria-pressed="false">Sound off</button>
+    </nav>
+  </header>
+
+  <aside id="explore-panel" class="side-panel" hidden aria-label="Destinations">
+    <div class="panel-heading">
+      <div>
+        <p class="panel-kicker">Find your way</p>
+        <h2>Seven places in the atelier</h2>
+      </div>
+      <button class="close-button" type="button" data-close="explore" aria-label="Close destinations">×</button>
+    </div>
+    <div id="destinations" class="destination-list"></div>
+    <p class="panel-note">Routes use both floors and the real stair.</p>
+  </aside>
+
+  <aside id="controls-panel" class="modal-panel" hidden aria-label="Controls">
+    <div class="panel-heading">
+      <div>
+        <p class="panel-kicker">Move through the room</p>
+        <h2>Controls</h2>
+      </div>
+      <button class="close-button" type="button" data-close="controls" aria-label="Close controls">×</button>
+    </div>
+    <dl class="control-list">
+      <div><dt>Drag</dt><dd>Look around</dd></div>
+      <div><dt>W A S D</dt><dd>Walk</dd></div>
+      <div><dt>Shift</dt><dd>Walk faster</dd></div>
+      <div><dt>Click the floor</dt><dd>Find a path</dd></div>
+      <div><dt>Click a visible book</dt><dd>Cast from here</dd></div>
+      <div><dt>E</dt><dd>Read the ledger when nearby</dd></div>
+      <div><dt>Touch</dt><dd>Left stick to walk, drag to look, tap to path</dd></div>
+    </dl>
+    <p class="panel-note">Sound stays off until you choose to enable it.</p>
+  </aside>
+
+  <button id="read-ledger" class="read-button glass-button" type="button" hidden>Read the ledger <span>E</span></button>
+
+  <div id="hint" class="hint">WASD to walk · Drag to look · Click the book to cast</div>
+  <div id="narrative-bubble" class="narrative-bubble" role="status" aria-live="polite" aria-hidden="true">
+    <span class="narrative-dot" aria-hidden="true"></span>
+    <span id="narrative-text"></span>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="touch-controls" class="touch-controls" aria-label="Touch movement">
+    <div id="joystick" class="joystick" role="application" aria-label="Movement joystick">
+      <div id="joystick-knob" class="joystick-knob"></div>
+    </div>
+  </div>
+
+  <section id="reader" class="reader" hidden aria-label="The Drape Ledger reader">
+    <div class="reader-topbar">
+      <span class="reader-running-title">The Drape Ledger</span>
+      <div class="reader-actions">
+        <button id="reader-cast" class="glass-button" type="button">Cast from this page</button>
+        <button id="reader-close" class="glass-button" type="button">Close</button>
+      </div>
+    </div>
+    <div class="reader-layout">
+      <figure class="reader-figure">
+        <img id="reader-image" src="assets/book/cover-reader.png" alt="The Drape Ledger cover">
+        <figcaption id="reader-counter">Cover</figcaption>
+      </figure>
+      <article class="reader-copy">
+        <p id="reader-kicker" class="reader-kicker">The Drape Ledger</p>
+        <h1 id="reader-title">A field ledger of cut, fold and drape</h1>
+        <p id="reader-subtitle" class="reader-subtitle">Eight studies from the workroom</p>
+        <p id="reader-body" class="reader-body"></p>
+        <ul id="reader-notes" class="reader-notes"></ul>
+        <div class="reader-pagination">
+          <button id="reader-prev" class="glass-button" type="button">Previous</button>
+          <button id="reader-next" class="glass-button" type="button">Next</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <noscript>This experience needs JavaScript and WebGL 1.</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

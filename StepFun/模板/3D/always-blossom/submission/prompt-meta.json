@@ -1,0 +1,59 @@
+{
+  "project": "Always Blossom · Floral Atelier",
+  "finalPromptFile": "Always Blossom - Final Prompt.md",
+  "iterationRounds": [
+    {
+      "round": 1,
+      "type": "initial-build",
+      "summary": "使用随包 materials 与 QA 基准，完成全英文 React/Three.js/GSAP 互动花店、离线单文件网页与双端视觉验收。"
+    },
+    {
+      "round": 2,
+      "type": "submission-packaging",
+      "summary": "整理提交表字段，生成 15 秒 16:9 预览视频、故事板截图、完整原始 Prompt、源文件包与验收报告。"
+    },
+    {
+      "round": 3,
+      "type": "review-self-check",
+      "summary": "按 Review 标准补充九维度最终 Prompt，执行 Chrome/WebKit、桌面/手机竖横屏、触控、离线、控制台、资源、首屏与帧率自检。"
+    }
+  ],
+  "skillsUsed": [
+    "frontend-design",
+    "webapp-testing"
+  ],
+  "externalMaterials": [
+    {
+      "source": "用户随包 materials/",
+      "items": [
+        "branding 背景与字标",
+        "24 种花材 GLB 与 WebP",
+        "receipt 纸纹与小票纹理",
+        "wrapping/twine-detail.png"
+      ],
+      "authorizationNote": "由用户提供；提交前需用户确认拥有合法授权。"
+    }
+  ],
+  "openSourceDependencies": [
+    "React",
+    "Three.js",
+    "GSAP",
+    "Paperlab",
+    "esbuild"
+  ],
+  "generatedDeliverables": [
+    "Always Blossom/index.html",
+    "Always Blossom/project/",
+    "Always Blossom/report.json",
+    "Always Blossom - Preview.mp4",
+    "Always Blossom - Preview.png",
+    "Always Blossom - Final Prompt.md",
+    "Always Blossom - Self Check.md",
+    "self-check-result.json"
+  ],
+  "notes": [
+    "最终 Prompt 已合并初始需求与后续迭代要求，可独立阅读。",
+    "原始逐轮对话未删除，提交表单使用最终版 Prompt。",
+    "原生 Safari 与 iOS/Android 真机未在当前 Windows 环境执行，已用 WebKit 与触控模拟覆盖近似路径。"
+  ]
+}

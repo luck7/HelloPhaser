@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "desktop": {
+    "brokenImages": [],
+    "canvases": [
+      {
+        "height": 150,
+        "width": 300
+      }
+    ],
+    "failedResources": [],
+    "overflow": false,
+    "text": "DL\n\nThe Drape Ledger\n\nPreparing cloth, paper and dust · 82%\n\nThe Drape Ledger\nAn atelier in cloth & light\nAutoplay\nExplore\nControls\nSound off\nWASD to walk · Drag to look · Click the book to cast",
+    "title": "The Drape Ledger",
+    "url": "http://127.0.0.1:8777/sites/the-drape-ledger/",
+    "viewport": [
+      1280,
+      720
+    ],
+    "errors": []
+  },
+  "mobile": {
+    "brokenImages": [],
+    "canvases": [
+      {
+        "height": 844,
+        "width": 390
+      }
+    ],
+    "failedResources": [],
+    "overflow": false,
+    "text": "The Drape Ledger\nAutoplay\nExplore\nControls\nSound off\nWASD to walk · Drag to look · Click the book to cast\nA wine-red ledger waits on the stand. Click it to begin.",
+    "title": "The Drape Ledger",
+    "url": "http://127.0.0.1:8777/sites/the-drape-ledger/",
+    "viewport": [
+      390,
+      844
+    ],
+    "errors": []
+  }
+}

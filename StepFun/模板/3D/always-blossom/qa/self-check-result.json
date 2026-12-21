@@ -1,0 +1,61 @@
+{
+  "url": "index.html",
+  "offline": true,
+  "browsers": {
+    "chromium": "158.0.8127.88",
+    "webkit": "27.2"
+  },
+  "viewports": {
+    "desktop": {
+      "flow": "passed",
+      "readyMs": 767.3,
+      "firstActionVisible": true,
+      "horizontalOverflow": false,
+      "externalResources": [],
+      "measuredFpsDuringWrap": 240,
+      "exportBytes": 215582,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "mobile-portrait": {
+      "flow": "passed",
+      "readyMs": 754.4,
+      "firstActionVisible": true,
+      "horizontalOverflow": false,
+      "externalResources": [],
+      "measuredFpsDuringWrap": 240,
+      "exportBytes": 113205,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "mobile-landscape": {
+      "flow": "passed",
+      "readyMs": 824.0,
+      "firstActionVisible": true,
+      "horizontalOverflow": false,
+      "externalResources": [],
+      "measuredFpsDuringWrap": 226,
+      "exportBytes": 70946,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "webkit-desktop": {
+      "flow": "passed",
+      "readyMs": 875.4,
+      "firstActionVisible": true,
+      "horizontalOverflow": false,
+      "externalResources": [],
+      "measuredFpsDuringWrap": 38,
+      "exportBytes": 168498,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    }
+  },
+  "allFlowsPassed": true,
+  "allConsoleClean": true,
+  "allResourcesLocal": true
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "archive_files_compared": 105,
+  "images_decoded": 72,
+  "build": {
+    "files": 10,
+    "output": "Created rebuilt/index.html",
+    "byte_identical": true
+  },
+  "source_entry_sha256": "a41cce466073a9f74142d38bca37a11eca18cbe603e4a44ed834b12999e5f62e",
+  "submitted_entry_sha256": "a41cce466073a9f74142d38bca37a11eca18cbe603e4a44ed834b12999e5f62e",
+  "cover_source": "desktop.png"
+}

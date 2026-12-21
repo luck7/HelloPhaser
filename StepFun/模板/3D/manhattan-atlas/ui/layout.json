@@ -1,0 +1,896 @@
+{
+  "tag": "html",
+  "attrs": {
+    "lang": "en"
+  },
+  "children": [
+    {
+      "tag": "head",
+      "children": [
+        "\n",
+        {
+          "tag": "meta",
+          "attrs": {
+            "charset": "utf-8"
+          }
+        },
+        {
+          "tag": "meta",
+          "attrs": {
+            "name": "viewport",
+            "content": "width=device-width,initial-scale=1"
+          }
+        },
+        "\n",
+        {
+          "tag": "meta",
+          "attrs": {
+            "name": "theme-color",
+            "content": "#201c27"
+          }
+        },
+        {
+          "tag": "meta",
+          "attrs": {
+            "name": "description",
+            "content": "An illustrated, interactive Manhattan field atlas. Move through the skyline, change the light, and discover five places along the island."
+          }
+        },
+        "\n",
+        {
+          "tag": "title",
+          "children": [
+            "Manhattan — Borough Atlas"
+          ]
+        },
+        "\n",
+        {
+          "tag": "link",
+          "attrs": {
+            "rel": "icon",
+            "href": "ui/favicon.svg"
+          }
+        },
+        {
+          "tag": "link",
+          "attrs": {
+            "rel": "stylesheet",
+            "href": "ui/style.css"
+          }
+        },
+        "\n\n"
+      ]
+    },
+    "\n",
+    {
+      "tag": "body",
+      "children": [
+        "\n",
+        {
+          "tag": "header",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "class": "brand",
+                "href": "#skyline",
+                "aria-label": "Borough Atlas, home"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "brandmark",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "tag": "i"
+                    },
+                    {
+                      "tag": "i"
+                    },
+                    {
+                      "tag": "i"
+                    },
+                    {
+                      "tag": "i"
+                    },
+                    {
+                      "tag": "i"
+                    }
+                  ]
+                },
+                "Borough Atlas"
+              ]
+            },
+            {
+              "tag": "nav",
+              "children": [
+                {
+                  "tag": "a",
+                  "attrs": {
+                    "href": "#skyline",
+                    "data-key": "skyline"
+                  },
+                  "children": [
+                    "Skyline"
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "attrs": {
+                    "href": "#atlas",
+                    "data-key": "atlas"
+                  },
+                  "children": [
+                    "Field atlas"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "headright"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "nyclock"
+                  },
+                  "children": [
+                    "NYC ",
+                    {
+                      "tag": "time",
+                      "attrs": {
+                        "id": "nyclock"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "attrs": {
+                    "id": "lang",
+                    "aria-label": "切换到中文"
+                  },
+                  "children": [
+                    "中文"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "\n",
+        {
+          "tag": "main",
+          "children": [
+            "\n",
+            {
+              "tag": "section",
+              "attrs": {
+                "id": "skyline",
+                "aria-label": "Interactive Manhattan skyline"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "sticky"
+                  },
+                  "children": [
+                    "\n",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "picture"
+                      },
+                      "children": [
+                        {
+                          "tag": "canvas",
+                          "attrs": {
+                            "id": "city",
+                            "role": "img",
+                            "aria-label": "Illustrated Manhattan skyline with a suspension bridge, glass towers, and sunset over the East River"
+                          }
+                        },
+                        "\n",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "hero-copy"
+                          },
+                          "children": [
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "hero-kicker"
+                              },
+                              "children": [
+                                {
+                                  "tag": "span"
+                                },
+                                {
+                                  "tag": "b",
+                                  "attrs": {
+                                    "data-key": "kicker"
+                                  },
+                                  "children": [
+                                    "NEW YORK CITY · FIELD ATLAS"
+                                  ]
+                                },
+                                {
+                                  "tag": "span"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "h1",
+                              "attrs": {
+                                "aria-label": "Manhattan"
+                              },
+                              "children": [
+                                {
+                                  "tag": "span",
+                                  "attrs": {
+                                    "class": "masthead-word",
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:0"
+                                      },
+                                      "children": [
+                                        "M"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:1"
+                                      },
+                                      "children": [
+                                        "a"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:2"
+                                      },
+                                      "children": [
+                                        "n"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:3"
+                                      },
+                                      "children": [
+                                        "h"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:4"
+                                      },
+                                      "children": [
+                                        "a"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:5"
+                                      },
+                                      "children": [
+                                        "t"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:6"
+                                      },
+                                      "children": [
+                                        "t"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:7"
+                                      },
+                                      "children": [
+                                        "a"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:8"
+                                      },
+                                      "children": [
+                                        "n"
+                                      ]
+                                    },
+                                    {
+                                      "tag": "i",
+                                      "attrs": {
+                                        "style": "--order:9"
+                                      },
+                                      "children": [
+                                        "."
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "p",
+                              "attrs": {
+                                "data-key": "subtitle"
+                              },
+                              "children": [
+                                "An island between two rivers."
+                              ]
+                            }
+                          ]
+                        },
+                        "\n",
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "plate-label mono"
+                          },
+                          "children": [
+                            {
+                              "tag": "i"
+                            },
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "data-key": "plate"
+                              },
+                              "children": [
+                                "PANORAMIC STUDY"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "coords mono"
+                          },
+                          "children": [
+                            "40°47′ N   73°58′ W"
+                          ]
+                        },
+                        "\n"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "console"
+                      },
+                      "children": [
+                        {
+                          "tag": "a",
+                          "attrs": {
+                            "href": "#atlas",
+                            "class": "explore"
+                          },
+                          "children": [
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "compass",
+                                "aria-hidden": "true"
+                              },
+                              "children": [
+                                "✥"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "data-key": "explore"
+                              },
+                              "children": [
+                                "Explore the atlas"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "scroll-hint"
+                          },
+                          "children": [
+                            {
+                              "tag": "i"
+                            },
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "data-key": "scroll"
+                              },
+                              "children": [
+                                "Scroll through the skyline"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "light"
+                          },
+                          "children": [
+                            {
+                              "tag": "button",
+                              "attrs": {
+                                "id": "playlight",
+                                "type": "button",
+                                "aria-label": "Play dusk to night"
+                              },
+                              "children": [
+                                "▷"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "lightlabel",
+                                "data-key": "light"
+                              },
+                              "children": [
+                                "Sky light"
+                              ]
+                            },
+                            {
+                              "tag": "input",
+                              "attrs": {
+                                "id": "light",
+                                "type": "range",
+                                "min": "0",
+                                "max": "100",
+                                "value": "0",
+                                "aria-label": "Sky light, afternoon to night"
+                              }
+                            },
+                            {
+                              "tag": "output",
+                              "attrs": {
+                                "for": "light",
+                                "id": "lighttime"
+                              },
+                              "children": [
+                                "18:00"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "\n"
+                  ]
+                }
+              ]
+            },
+            "\n",
+            {
+              "tag": "section",
+              "attrs": {
+                "id": "atlas",
+                "class": "atlas"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "atlas-heading"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "eyebrow",
+                            "data-key": "atlasKicker"
+                          },
+                          "children": [
+                            "THE ISLAND / SOUTH TO NORTH"
+                          ]
+                        },
+                        {
+                          "tag": "h2",
+                          "attrs": {
+                            "data-key": "title"
+                          },
+                          "children": [
+                            "The field atlas",
+                            {
+                              "tag": "span",
+                              "children": [
+                                "."
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "attrs": {
+                        "data-key": "intro"
+                      },
+                      "children": [
+                        "Five stops along the island. Pick a place to look closer."
+                      ]
+                    }
+                  ]
+                },
+                "\n",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "atlas-grid"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "stop-list",
+                        "id": "stops",
+                        "role": "group",
+                        "aria-label": "Select a place"
+                      }
+                    },
+                    {
+                      "tag": "article",
+                      "attrs": {
+                        "id": "selected",
+                        "class": "selected"
+                      },
+                      "children": [
+                        {
+                          "tag": "button",
+                          "attrs": {
+                            "id": "enter-district",
+                            "class": "plate",
+                            "type": "button"
+                          },
+                          "children": [
+                            {
+                              "tag": "canvas",
+                              "attrs": {
+                                "id": "district",
+                                "role": "img"
+                              }
+                            },
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "id": "tag",
+                                "class": "plate-tag mono"
+                              }
+                            },
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "enter-pill"
+                              },
+                              "children": [
+                                {
+                                  "tag": "span",
+                                  "attrs": {
+                                    "class": "portal-symbol",
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    "◇"
+                                  ]
+                                },
+                                {
+                                  "tag": "span",
+                                  "attrs": {
+                                    "id": "enter-label"
+                                  },
+                                  "children": [
+                                    "Walk inside"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "card-body"
+                          },
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "attrs": {
+                                    "id": "category",
+                                    "class": "eyebrow"
+                                  }
+                                },
+                                {
+                                  "tag": "h3",
+                                  "attrs": {
+                                    "id": "place"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "attrs": {
+                                "id": "notes",
+                                "class": "notes",
+                                "data-key": "read"
+                              },
+                              "children": [
+                                "Field notes"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "attrs": {
+                            "id": "summary"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "\n"
+          ]
+        },
+        {
+          "tag": "footer",
+          "children": [
+            {
+              "tag": "span",
+              "children": [
+                "Borough Atlas ",
+                {
+                  "tag": "em",
+                  "children": [
+                    "/"
+                  ]
+                },
+                " New York City"
+              ]
+            },
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "#skyline",
+                "data-key": "back"
+              },
+              "children": [
+                "Back to skyline"
+              ]
+            }
+          ]
+        },
+        "\n",
+        {
+          "tag": "dialog",
+          "attrs": {
+            "id": "dialog"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "dialog-bar"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "class": "eyebrow",
+                    "data-key": "read"
+                  },
+                  "children": [
+                    "Field notes"
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "attrs": {
+                    "id": "close",
+                    "aria-label": "Close"
+                  },
+                  "children": [
+                    "×"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "id": "note-content"
+              }
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "note-nav"
+              },
+              "children": [
+                {
+                  "tag": "button",
+                  "attrs": {
+                    "id": "prev"
+                  }
+                },
+                {
+                  "tag": "button",
+                  "attrs": {
+                    "id": "next"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "\n",
+        {
+          "tag": "dialog",
+          "attrs": {
+            "id": "walk",
+            "aria-labelledby": "walk-name"
+          },
+          "children": [
+            {
+              "tag": "canvas",
+              "attrs": {
+                "id": "walk-view",
+                "tabindex": "0"
+              }
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "walk-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "id": "walk-name"
+                  }
+                },
+                {
+                  "tag": "button",
+                  "attrs": {
+                    "type": "button",
+                    "id": "walk-exit"
+                  },
+                  "children": [
+                    "Back to atlas"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "walk-foot"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "attrs": {
+                    "id": "walk-help"
+                  }
+                },
+                {
+                  "tag": "button",
+                  "attrs": {
+                    "type": "button",
+                    "id": "walk-reset"
+                  },
+                  "children": [
+                    "Return to entrance"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attrs": {
+                "id": "walk-pad"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "attrs": {
+                    "id": "pad-knob"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "\n",
+        {
+          "tag": "script",
+          "attrs": {
+            "src": "runtime/scene.js"
+          }
+        },
+        "\n",
+        {
+          "tag": "script",
+          "attrs": {
+            "src": "runtime/evening.js"
+          }
+        },
+        "\n",
+        {
+          "tag": "script",
+          "attrs": {
+            "src": "runtime/blocks.js"
+          }
+        },
+        "\n",
+        {
+          "tag": "script",
+          "attrs": {
+            "src": "runtime/materials.js"
+          }
+        },
+        "\n",
+        {
+          "tag": "script",
+          "attrs": {
+            "src": "runtime/render3d.js"
+          }
+        },
+        "\n",
+        {
+          "tag": "script",
+          "attrs": {
+            "src": "runtime/walk.js"
+          }
+        },
+        "\n",
+        {
+          "tag": "script",
+          "attrs": {
+            "src": "runtime/app.js"
+          }
+        },
+        "\n"
+      ]
+    }
+  ]
+}

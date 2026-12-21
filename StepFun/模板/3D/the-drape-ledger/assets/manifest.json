@@ -1,0 +1,661 @@
+{
+  "title": "The Drape Ledger",
+  "coordinateSystem": "Z up, metres, little-endian",
+  "vertices": 1076018,
+  "triangles": 1878795,
+  "textures": {
+    "cover": "book/cover-map.png",
+    "pages": "book/atlas.png",
+    "wide": "light/wide.jpg",
+    "overhead": "light/overhead.jpg",
+    "depthAtlas": "light/depth.la8.gz",
+    "shadowAtlas": null,
+    "probe00": "light/probes/view00.jpg",
+    "probe01": "light/probes/view01.jpg",
+    "probe02": "light/probes/view02.jpg",
+    "probe03": "light/probes/view03.jpg",
+    "probe04": "light/probes/view04.jpg",
+    "probe05": "light/probes/view05.jpg",
+    "probe06": "light/probes/view06.jpg",
+    "probe07": "light/probes/view07.jpg",
+    "probe08": "light/probes/view08.jpg",
+    "probe09": "light/probes/view09.jpg",
+    "probe10": "light/probes/view10.jpg",
+    "probe11": "light/probes/view11.jpg",
+    "probe12": "light/probes/view12.jpg",
+    "probe13": "light/probes/view13.jpg",
+    "probe14": "light/probes/view14.jpg",
+    "probe15": "light/probes/view15.jpg",
+    "probe16": "light/probes/view16.jpg",
+    "probe17": "light/probes/view17.jpg",
+    "probe18": "light/probes/view18.jpg",
+    "probe19": "light/probes/view19.jpg",
+    "probe20": "light/probes/view20.jpg",
+    "probe21": "light/probes/view21.jpg",
+    "probe22": "light/probes/view22.jpg",
+    "probe23": "light/probes/view23.jpg",
+    "probe24": "light/probes/view24.jpg",
+    "probe25": "light/probes/view25.jpg",
+    "probe26": "light/probes/view26.jpg",
+    "probe27": "light/probes/view27.jpg",
+    "probe28": "light/probes/view28.jpg",
+    "probe29": "light/probes/view29.jpg",
+    "probe30": "light/probes/view30.jpg",
+    "probe31": "light/probes/view31.jpg"
+  },
+  "fxBuffers": {
+    "shards": "fx/shards.f32.gz",
+    "dust": "fx/dust.f32.gz",
+    "leaves": "fx/leaves.f32.gz",
+    "tears": "fx/tears.f32.gz",
+    "solarDust": "fx/solarDust.f32.gz",
+    "shadowLeaves": "fx/shadowLeaves.f32.gz",
+    "halo": "fx/halo.f32.gz",
+    "pickBox": "fx/pickBox.f32.gz"
+  },
+  "shaderPrograms": [
+    "bookPick",
+    "bookTear",
+    "daylightMotes",
+    "folioCaster",
+    "haloMesh",
+    "leavesProg",
+    "roomPick",
+    "roomProgram",
+    "shard",
+    "spark",
+    "sunCaster",
+    "tearCaster"
+  ],
+  "referenceFrames": [
+    {
+      "time": 0,
+      "passes": "spec/entrance.json",
+      "image": "reference/entrance.jpg"
+    },
+    {
+      "time": 5.7,
+      "passes": "spec/cover.json",
+      "image": "reference/cover.jpg"
+    },
+    {
+      "time": 13.2,
+      "passes": "spec/unwind.json",
+      "image": "reference/unwind.jpg"
+    },
+    {
+      "time": 21.5,
+      "passes": "spec/assembly.json",
+      "image": "reference/assembly.jpg"
+    },
+    {
+      "time": 27.35,
+      "passes": "spec/release.json",
+      "image": "reference/release.jpg"
+    },
+    {
+      "time": 32.7,
+      "passes": "spec/burn.json",
+      "image": "reference/burn.jpg"
+    },
+    {
+      "time": 37.4,
+      "passes": "spec/restore.json",
+      "image": "reference/restore.jpg"
+    }
+  ],
+  "clock": {
+    "speed": 1.3,
+    "manualStart": 6.1,
+    "autoplayStart": 0,
+    "end": 40,
+    "overhead": [
+      [
+        10.45,
+        19.05
+      ],
+      [
+        25.72,
+        29.8
+      ]
+    ],
+    "crossfadeMs": 340
+  },
+  "files": [
+    {
+      "path": "book/atlas.png",
+      "bytes": 6778204,
+      "sha256": "b1efcaf2e10e8ddc5f049fa35cb476f5f798a9809dabc2307796a022beeae865"
+    },
+    {
+      "path": "book/cover-map.png",
+      "bytes": 1511147,
+      "sha256": "9e413c2b7706e611cc564185618d28796886acbf91eef8f68ae78f8b18181c5d"
+    },
+    {
+      "path": "book/cover-reader.png",
+      "bytes": 966660,
+      "sha256": "a8b6bd828c2d7fc2e5ea43cefe5477736d4ec8937ad1ce8509a78efc0fdd41aa"
+    },
+    {
+      "path": "book/plate-01.png",
+      "bytes": 708930,
+      "sha256": "62530f372c32a5b13609baf3031f7f788f39dcdc7d5c96320834232b54298325"
+    },
+    {
+      "path": "book/plate-02.png",
+      "bytes": 713173,
+      "sha256": "02318c98dddc2b97a59612f204b9038ebffa69087a760fec6d59b154467c132b"
+    },
+    {
+      "path": "book/plate-03.png",
+      "bytes": 707526,
+      "sha256": "cb8fe4562d0115311f9dd3d75abd3609ebadd53c93caf6060228be19a44881bb"
+    },
+    {
+      "path": "book/plate-04.png",
+      "bytes": 691847,
+      "sha256": "f223247873638ebef4ebea492678b0757ade0cad35d2d41a266a81ab4b61295d"
+    },
+    {
+      "path": "book/plate-05.png",
+      "bytes": 708970,
+      "sha256": "eabed498a6d0c1a0993e0f444c6b03a4b5723f53363d30cd6670674d5a58f6db"
+    },
+    {
+      "path": "book/plate-06.png",
+      "bytes": 695130,
+      "sha256": "d5a88995de6f3805da0c466301ea50d981e13030aa903800157c71a93b7b1f2d"
+    },
+    {
+      "path": "book/plate-07.png",
+      "bytes": 698646,
+      "sha256": "ef169f69967682feeeaa5cdd5ca05942f35f5951dfc4bbd4a4a19f10b8caa314"
+    },
+    {
+      "path": "book/plate-08.png",
+      "bytes": 716085,
+      "sha256": "4e50c011996cc9c7f1262d48d1056d0e36f5cb0282a11c3dba97ece9062042ab"
+    },
+    {
+      "path": "cameras/autoplay-960x600.json",
+      "bytes": 937100,
+      "sha256": "f25a8278c0cb9e16df2fcf4eac5516edf5781c43c70e22c5a796d2b7de062c38"
+    },
+    {
+      "path": "cameras/book-to-entry.json",
+      "bytes": 12560,
+      "sha256": "89702b6fcf498007dafa2f8d9183488156cd460a03e99d3adc90cc5ebde03c44"
+    },
+    {
+      "path": "cameras/orbit.json",
+      "bytes": 9430,
+      "sha256": "99a135bad0cd16f06397005aaeecee50637bc30582b3025f08e7adb4e40cdc7b"
+    },
+    {
+      "path": "cameras/overhead.json",
+      "bytes": 410,
+      "sha256": "c8a96f73c01336dbbe36ef9dd073d3cb2b7408e7db0036be6024ef7df6d11cbc"
+    },
+    {
+      "path": "fx/dust.f32.gz",
+      "bytes": 197985,
+      "sha256": "cb62db4a97f484fc3208a7f377ad504619f52665f742ee459b138eed2a431331"
+    },
+    {
+      "path": "fx/halo.f32.gz",
+      "bytes": 32,
+      "sha256": "1c65f0dba6168ffd9bd675643c51f29f45a7edc8f28b715b1913a960463a113a"
+    },
+    {
+      "path": "fx/leaves.f32.gz",
+      "bytes": 154934,
+      "sha256": "1d2ece48dd5a320e1add13a53b72bdbbb7b7150297579e1112b41b7c471e4d37"
+    },
+    {
+      "path": "fx/lift-surfaces.bin",
+      "bytes": 88296,
+      "sha256": "1f0fcca2933387764235b6f67c114ce921bef39e61ecdee1402d5584a1c30e62"
+    },
+    {
+      "path": "fx/pickBox.f32.gz",
+      "bytes": 102,
+      "sha256": "36dd6c1b3b263629820b53a0d8a69280b90495016742a349acce9f8c985b3ede"
+    },
+    {
+      "path": "fx/room-hits.bin",
+      "bytes": 276078,
+      "sha256": "7dcb777816797f6917c9acc19b2c43e24bb9dc239ea477b43ec4469422ddc6a9"
+    },
+    {
+      "path": "fx/shadowLeaves.f32.gz",
+      "bytes": 4510,
+      "sha256": "0763275001cb6735ed3c54a5e9b9d92d74383b5a71e64b0474b7f23bfd75a129"
+    },
+    {
+      "path": "fx/shards.f32.gz",
+      "bytes": 730220,
+      "sha256": "f77b86ec609d8ffdd859f0540243c4a7798424d05259f7ffb9b5879323c1e694"
+    },
+    {
+      "path": "fx/solarDust.f32.gz",
+      "bytes": 33001,
+      "sha256": "5504345d7b028622a9f4af35f3692d0aaf58e0c9b24dd0070caac95da5799cd7"
+    },
+    {
+      "path": "fx/tears.f32.gz",
+      "bytes": 52321,
+      "sha256": "5ac453d4309efbb6ebf0ca13dd9140d5d92d0d9aaa521be33edd1ac72941da22"
+    },
+    {
+      "path": "light/depth.la8.gz",
+      "bytes": 9915945,
+      "sha256": "374d0be7194676c22d6720de7c919f60cda52dc4ea5d69131bdf0dd048781b32"
+    },
+    {
+      "path": "light/overhead.jpg",
+      "bytes": 485303,
+      "sha256": "74462b81dd83ebb6df420f045deab03f5e984e6058fd9ac3bde30676fe1a935f"
+    },
+    {
+      "path": "light/probes/view00.jpg",
+      "bytes": 473733,
+      "sha256": "ef47f624336b1710b138a0cef7985a29441721962f52051a2890dbbb9542d7a3"
+    },
+    {
+      "path": "light/probes/view01.jpg",
+      "bytes": 384579,
+      "sha256": "89a1b5ff64462fd30d0bb07fd87e754f6410ffc067dae26378a0563a338bf766"
+    },
+    {
+      "path": "light/probes/view02.jpg",
+      "bytes": 460290,
+      "sha256": "a2e83b40a486b3c6751ea69c3908bf5d1c8c1ca6fac11c2c877950732cb31186"
+    },
+    {
+      "path": "light/probes/view03.jpg",
+      "bytes": 308996,
+      "sha256": "131cbbeea6a08b92f72f1fcdfd1a3086f653b0cc5220f79049fc5f8e54067178"
+    },
+    {
+      "path": "light/probes/view04.jpg",
+      "bytes": 424090,
+      "sha256": "a8954bf5c99212d4d5715064c530c2e6a353d2b5b8979be854aebe941d98b694"
+    },
+    {
+      "path": "light/probes/view05.jpg",
+      "bytes": 409826,
+      "sha256": "5b1d146cc8c259a341afabd1c5f1e5addda276ff08a8df0c12d0e1e346be413f"
+    },
+    {
+      "path": "light/probes/view06.jpg",
+      "bytes": 404451,
+      "sha256": "6d922d92cb1acc1d2e74eaac4f6a6b5bf06d5472f34790495f8e013c903b1cc0"
+    },
+    {
+      "path": "light/probes/view07.jpg",
+      "bytes": 414125,
+      "sha256": "7d4e4875be4f48db30b6ee8c3bdf553dbd20159caeef308994933ee790a7d617"
+    },
+    {
+      "path": "light/probes/view08.jpg",
+      "bytes": 398530,
+      "sha256": "5fc34b83f2555a446a8fad3f85af60a05effdeb3a008c786c706822dcc300719"
+    },
+    {
+      "path": "light/probes/view09.jpg",
+      "bytes": 439583,
+      "sha256": "0bfa496fcd1141ece96b13e7630b96c81312f9752160ec45391a559fab47f051"
+    },
+    {
+      "path": "light/probes/view10.jpg",
+      "bytes": 487495,
+      "sha256": "ba0af1ad7315a7ce4686f6b5e74b009acce70127044ca731732ca906f87a4aa9"
+    },
+    {
+      "path": "light/probes/view11.jpg",
+      "bytes": 478725,
+      "sha256": "4a5fed522d7d734c9edbaf672134adc2db81f282dd0663614007801c74625bfa"
+    },
+    {
+      "path": "light/probes/view12.jpg",
+      "bytes": 311458,
+      "sha256": "6f5c73edc1001362a7551842be5ce624c28bb586287822385dda9245e14ba18c"
+    },
+    {
+      "path": "light/probes/view13.jpg",
+      "bytes": 301575,
+      "sha256": "e0c3b4a1f210ff90cde04cbd080e4bef6b9deaaccc821088f1ff64c19944e5ce"
+    },
+    {
+      "path": "light/probes/view14.jpg",
+      "bytes": 276405,
+      "sha256": "50fcb27abc35e15e05f1c3bfc1b3b5047f6e0cf4b4d34bef10deb246bddd485a"
+    },
+    {
+      "path": "light/probes/view15.jpg",
+      "bytes": 334369,
+      "sha256": "48bab9fce13d7c8f7f183d91e51c425e89cb513a3e7795a5f69aae93121c5c48"
+    },
+    {
+      "path": "light/probes/view16.jpg",
+      "bytes": 324386,
+      "sha256": "6de283e8a6daf2da08968c1ff6895713fdcd97d6f2ef85ab474b0077179252f8"
+    },
+    {
+      "path": "light/probes/view17.jpg",
+      "bytes": 455495,
+      "sha256": "3d242fecac349fcb1f6b62da1ec64d7ca47d5a3b48aed023f959797e72a2dd34"
+    },
+    {
+      "path": "light/probes/view18.jpg",
+      "bytes": 401775,
+      "sha256": "a2cb4f28ceb396b818a70459fb8faeb97061f6efda2a6aee51923382603e083f"
+    },
+    {
+      "path": "light/probes/view19.jpg",
+      "bytes": 269473,
+      "sha256": "648da5b70a622e001bcd8d38b3c66d2de3ec7af7f45150975c11a993e1d85225"
+    },
+    {
+      "path": "light/probes/view20.jpg",
+      "bytes": 267764,
+      "sha256": "8142e1172f2bd983b3563efecb70c688c652d104f3a91bc54757229ee1f8cc4d"
+    },
+    {
+      "path": "light/probes/view21.jpg",
+      "bytes": 388082,
+      "sha256": "914ff1eb109d13c1ce6a1ebb042a3ffc6f9b0d5c562559d9602ef1e70603d732"
+    },
+    {
+      "path": "light/probes/view22.jpg",
+      "bytes": 359578,
+      "sha256": "1b9ce6268545ec9d86bc4437681c02efda82ee92a78318db3277b38a9e3f1bb3"
+    },
+    {
+      "path": "light/probes/view23.jpg",
+      "bytes": 299043,
+      "sha256": "a31110a0ca1fd8afa8b2b812c7568c9f7c7b397cfaea09405594775888548de3"
+    },
+    {
+      "path": "light/probes/view24.jpg",
+      "bytes": 258486,
+      "sha256": "4d88575811c93b59afa4292a62cf13204cd608572789bddb3eafd81630183a2d"
+    },
+    {
+      "path": "light/probes/view25.jpg",
+      "bytes": 280249,
+      "sha256": "8cf781cd9a5d266f26f7bc70d2488c3d3af94c9a3212b329a8919af9e934394d"
+    },
+    {
+      "path": "light/probes/view26.jpg",
+      "bytes": 350504,
+      "sha256": "8157856bb3700a1402a9086ae8f20afa148e74a3632935d51ea6f9f9d60068a3"
+    },
+    {
+      "path": "light/probes/view27.jpg",
+      "bytes": 394741,
+      "sha256": "1c66113f2f403f002a38349c20971987ce61ae08f6cb0ae480e78be7e751b42d"
+    },
+    {
+      "path": "light/probes/view28.jpg",
+      "bytes": 267001,
+      "sha256": "ed239aaa5b6709769d69d1f42fdc884033a979d25ed4f435598f2361551a4716"
+    },
+    {
+      "path": "light/probes/view29.jpg",
+      "bytes": 284903,
+      "sha256": "071a4b0d8fd1894a639ad025a913e00d6c522ee3870bb0d6586802970e4c37b1"
+    },
+    {
+      "path": "light/probes/view30.jpg",
+      "bytes": 279070,
+      "sha256": "2234639be8926f18eefaacb16859c594b4e9882d751cecaac2335142fd17f3da"
+    },
+    {
+      "path": "light/probes/view31.jpg",
+      "bytes": 268495,
+      "sha256": "321ece23be06c42622ef021f855786a37c1030827778633ddc40102bb793b5cc"
+    },
+    {
+      "path": "light/probes.json",
+      "bytes": 12087,
+      "sha256": "cb110bab0a15e34cbd462fed555a629227d7892edfbdc77cec39649e469e8c04"
+    },
+    {
+      "path": "light/wide.jpg",
+      "bytes": 275791,
+      "sha256": "3fa18e6d0a77a1f3cbb4d21936f670142efcb8141d67e048a1ba66beb095076d"
+    },
+    {
+      "path": "MANUAL.md",
+      "bytes": 8031,
+      "sha256": "614beee9ed4eab23897f9505305a5c5f022dda148573a30ef24703cdcab6837d"
+    },
+    {
+      "path": "navigation/grid.json",
+      "bytes": 30,
+      "sha256": "1b112e3ff21143eae2abe3aa0f9f0fd2bb6ae1eacecd03781715b9e2519fa5b5"
+    },
+    {
+      "path": "navigation/grid.u8",
+      "bytes": 42728,
+      "sha256": "2b6f4495b4eece54d82a06a75278c2d0b2be4810024a847bf886d380ba11f977"
+    },
+    {
+      "path": "reference/assembly.jpg",
+      "bytes": 132638,
+      "sha256": "f8e9cc2cb164442305325a4b095c8dde9432d28f83e1fb5867da1cbf6df4359a"
+    },
+    {
+      "path": "reference/burn.jpg",
+      "bytes": 95696,
+      "sha256": "7d1e0d9122fd72e9ce8b1133c1b153828a785a0f662b0672764eb6ce40dc5068"
+    },
+    {
+      "path": "reference/cover.jpg",
+      "bytes": 124816,
+      "sha256": "a62d05a4c6ac40783f0f699fc9c3938724e9456ec024bb2a5acf42be80bdbd5e"
+    },
+    {
+      "path": "reference/entrance.jpg",
+      "bytes": 154872,
+      "sha256": "3da3d9ef7127951770777781a19c79f3308f526e605a0e66b37d3c28f226c005"
+    },
+    {
+      "path": "reference/release.jpg",
+      "bytes": 115517,
+      "sha256": "05876f32e11698ebb8e365e478702cf31cd8dd0eba8a1518ed1484fe221d797a"
+    },
+    {
+      "path": "reference/restore.jpg",
+      "bytes": 158881,
+      "sha256": "6686a1384f26d7933e695c71a4d4348a55c485ffb1d2f41cff454dc5b14aff33"
+    },
+    {
+      "path": "reference/unwind.jpg",
+      "bytes": 196296,
+      "sha256": "b83a8d7ab74d90c4f08afd55ceb4b92fd02c110e55bc3d112b468add691759f9"
+    },
+    {
+      "path": "scene/atelier.mesh.gz",
+      "bytes": 15824436,
+      "sha256": "db8766a3dc699a09b79c448263032e7fcbe053e28c5efa7f70c6f8415d280656"
+    },
+    {
+      "path": "scene/clusters.json",
+      "bytes": 124488,
+      "sha256": "3ced3e7c69bde128ed9d2fbdb53e637ddc8b7a1b4000154714ca88f3eff773c2"
+    },
+    {
+      "path": "shaders/bookPick.frag",
+      "bytes": 707,
+      "sha256": "57c0d2a36b28f51f1be6fb27953789baca3727ec7f679faec3e76b9531bde54c"
+    },
+    {
+      "path": "shaders/bookPick.vert",
+      "bytes": 1755,
+      "sha256": "f5240f48c5e234047a205060cf0f10d839f340592cb81b623de515a110e571d3"
+    },
+    {
+      "path": "shaders/bookTear.frag",
+      "bytes": 1375,
+      "sha256": "6744910d2500f93f031d8392e45bbc73a0f2dabdee88679694cd7a280c4e5391"
+    },
+    {
+      "path": "shaders/bookTear.vert",
+      "bytes": 4581,
+      "sha256": "d5e655b5468da5b4cf0af028d479c863b542eaa000e249985b3689012dd3ffaf"
+    },
+    {
+      "path": "shaders/daylightMotes.frag",
+      "bytes": 1000,
+      "sha256": "c75fb7778042c185765c9d0d0361e131a62c5f9fdf4b6ce85661c5ca96b63ed3"
+    },
+    {
+      "path": "shaders/daylightMotes.vert",
+      "bytes": 1923,
+      "sha256": "82833c60dd6cc7ad5c2bca2f0bd7b060a2dc3b44494680b10460b2c18f70cbd2"
+    },
+    {
+      "path": "shaders/folioCaster.frag",
+      "bytes": 1591,
+      "sha256": "b59c845e6410148e4c002d7751453fe16115340ae9b7f00ed259badf8bba3f92"
+    },
+    {
+      "path": "shaders/folioCaster.vert",
+      "bytes": 5881,
+      "sha256": "5be6012f81cc02ce85d643d04f3ea4b740cd1ab9bb1a2fe660efbbb9c31e4545"
+    },
+    {
+      "path": "shaders/haloMesh.frag",
+      "bytes": 989,
+      "sha256": "984abf5361ef7e4568fcfd457927148c5cbb5a3bbf9a331eceddc20421c120e7"
+    },
+    {
+      "path": "shaders/haloMesh.vert",
+      "bytes": 1886,
+      "sha256": "106a2c4cbe2bcf8ad7b299a6c3cf605862ad3ba61a0de51d6c497d634f62940a"
+    },
+    {
+      "path": "shaders/leavesProg.frag",
+      "bytes": 3559,
+      "sha256": "b4b05f340d856fd31dbd144c16cfb5df03aa637581c4e25b16eb91b9dbe0f249"
+    },
+    {
+      "path": "shaders/leavesProg.vert",
+      "bytes": 5878,
+      "sha256": "8de6d665831330ea3410778ca0a56a89c375a3cd6c5dd10f69b705bf64668306"
+    },
+    {
+      "path": "shaders/roomPick.frag",
+      "bytes": 774,
+      "sha256": "83d40e42c6e29c9711549112660dbb019e58b7a38ac4d076174e44975bea2f17"
+    },
+    {
+      "path": "shaders/roomPick.vert",
+      "bytes": 768,
+      "sha256": "1dceb44ebf6156db42dd56a0886a70f6c659351e499ec8bbbb0880086f89e2b6"
+    },
+    {
+      "path": "shaders/roomProgram.frag",
+      "bytes": 4954,
+      "sha256": "aa87461fe764bcaa264c25818bac8b74d4f102648a52f8b16819fe4d3a7b1192"
+    },
+    {
+      "path": "shaders/roomProgram.vert",
+      "bytes": 1018,
+      "sha256": "1cda98cd6d507e49a3c121078a8c3a48cfa640e763b48ec6aac3feb8df3dbd47"
+    },
+    {
+      "path": "shaders/shard.frag",
+      "bytes": 1433,
+      "sha256": "0b5fe3c48b3e5669b09eb0dc1fa909d4275448f9021e34e57f17ed7c7699cddd"
+    },
+    {
+      "path": "shaders/shard.vert",
+      "bytes": 4423,
+      "sha256": "0b3f713dfe320d1c991072de7111ae98ab899652ac3a94bf99c766292371f802"
+    },
+    {
+      "path": "shaders/spark.frag",
+      "bytes": 879,
+      "sha256": "6a9122e185ff5dd5e8d4102257e2e00005c8852bf74d1a919ca8e9a95ae33f04"
+    },
+    {
+      "path": "shaders/spark.vert",
+      "bytes": 4057,
+      "sha256": "05387b8ef3b0fd59cb8ec62044a8ee6e682e42d21e59c8f5e13c68d363db4d8d"
+    },
+    {
+      "path": "shaders/sunCaster.frag",
+      "bytes": 826,
+      "sha256": "917c3dcc7b92baff230b3c67872db93b7ee9cb5e5f6237583c12985354895d18"
+    },
+    {
+      "path": "shaders/sunCaster.vert",
+      "bytes": 1346,
+      "sha256": "dd4b89ef74fa1e40437c11be56250ceb117c98e0f84c36e9a1dc9e3aaa6d18ac"
+    },
+    {
+      "path": "shaders/tearCaster.frag",
+      "bytes": 832,
+      "sha256": "026899203fe14ac48a278ea7142a33bfed7d1850301e88ca97be6a2d9de667a4"
+    },
+    {
+      "path": "shaders/tearCaster.vert",
+      "bytes": 4584,
+      "sha256": "2038e45243f9c4c94457b493b3ef8146281183952e1cc405994d9e7e14420d86"
+    },
+    {
+      "path": "source/Atelier_Slim_Form.blend",
+      "bytes": 11507587,
+      "sha256": "4ebceb33d0cece2c2958d40ab82a7e9ed84fb47916393720c17a99b9abd3968a"
+    },
+    {
+      "path": "spec/assembly.json",
+      "bytes": 10682,
+      "sha256": "637c291f990d7b7de6e13b82e7efb970e2f0bf86f0e4dae9a684edba82eeea76"
+    },
+    {
+      "path": "spec/burn.json",
+      "bytes": 10750,
+      "sha256": "31a8c5274dc3c9af1c6ee148bb355ca3bcfd12c96be036bfbec8e97c920237c6"
+    },
+    {
+      "path": "spec/content.json",
+      "bytes": 2456,
+      "sha256": "84d8dd96ceab6847fa1fae4038677bc17eee37811b117315b6de12c7ff77a9aa"
+    },
+    {
+      "path": "spec/cover.json",
+      "bytes": 12228,
+      "sha256": "d8f6eb06e56a41c4115ec038eaed5ba5272743c4581e3fb731ae3dbff258076f"
+    },
+    {
+      "path": "spec/entrance.json",
+      "bytes": 9691,
+      "sha256": "222c19b755e34c2295bd0b2052422ead774ac28d98ac330b0f9aa624ed19841a"
+    },
+    {
+      "path": "spec/release.json",
+      "bytes": 12342,
+      "sha256": "f689b53794686df2cf445aee77ef0ced7be6d9bd36659133921fc9efb2d32597"
+    },
+    {
+      "path": "spec/restore.json",
+      "bytes": 10831,
+      "sha256": "15c78170cfad236dae19be457350341568c10f19065c358cc601b17beb6f8aa1"
+    },
+    {
+      "path": "spec/unwind.json",
+      "bytes": 12325,
+      "sha256": "0ecec360e4a5b39885d4922695ac1803f4a621ed7c07cd263cd963175e1f8b07"
+    },
+    {
+      "path": "WORKBUDDY_PROMPT.md",
+      "bytes": 3858,
+      "sha256": "0efc705dfd650fe611508af1a1e8b1c9ff9f26193719830407378297cdc6dbc0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "chromium": {
+    "load_ms": 1819,
+    "fps": 59.2,
+    "pattern_archive_layer": 1,
+    "pattern_archive_z": 2.72,
+    "bookstand_layer": 0,
+    "bookstand_z": 0,
+    "console_errors": [],
+    "http_errors": []
+  },
+  "mobile": {
+    "joystick_moved": true,
+    "horizontal_overflow": false,
+    "console_errors": []
+  },
+  "webkit": {
+    "ready": true,
+    "console_errors": []
+  },
+  "manual_camera": {
+    "arrival_transition_ms": 680,
+    "drag_cancels_path": true,
+    "arrival_snap_removed": true,
+    "pattern_archive_open_view": true
+  },
+  "collision": {
+    "furniture_volumes": 10,
+    "cutting_tables_safe_arrival": true,
+    "table_edge_stop_passed": true,
+    "seven_destinations_reachable": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "viewport": [
+    960,
+    600
+  ],
+  "mode": "high-quality Three.js runtime",
+  "mean_absolute_rgb_error": {
+    "entrance": [
+      39.7,
+      38.7,
+      39.82
+    ],
+    "cover": [
+      4.65,
+      2.82,
+      2.14
+    ],
+    "unwind": [
+      16.53,
+      14.3,
+      12.75
+    ],
+    "assembly": [
+      3.47,
+      3.09,
+      3.72
+    ],
+    "release": [
+      2.17,
+      1.71,
+      2.04
+    ],
+    "burn": [
+      2.22,
+      1.63,
+      2.28
+    ],
+    "restore": [
+      2.94,
+      1.97,
+      2.31
+    ]
+  },
+  "console_errors": []
+}

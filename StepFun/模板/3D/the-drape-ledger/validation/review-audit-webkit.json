@@ -1,0 +1,12 @@
+{
+  "webkit": {
+    "ready": true,
+    "error": null,
+    "load_ms": 3623,
+    "low_quality": false,
+    "console_errors": [],
+    "http_errors": [],
+    "external_requests": [],
+    "reader_last": "08 / 08"
+  }
+}

@@ -1,0 +1,707 @@
+{
+  "stemsPerBouquet": 8,
+  "flowers": [
+    {
+      "id": 1,
+      "name": "Garden Rose",
+      "priceUSD": 8,
+      "variants": [
+        {
+          "shade": "Shell Pink",
+          "color": "#d4a59f",
+          "model": "flowers/01-garden-rose/shell-pink.glb",
+          "stem": "flowers/01-garden-rose/shell-pink-stem.webp",
+          "stamp": "flowers/01-garden-rose/shell-pink-stamp.webp",
+          "detail": "flowers/01-garden-rose/shell-pink-detail.webp"
+        },
+        {
+          "shade": "Porcelain",
+          "color": "#ebe0ce",
+          "model": "flowers/01-garden-rose/porcelain.glb",
+          "stem": "flowers/01-garden-rose/porcelain-stem.webp",
+          "stamp": "flowers/01-garden-rose/porcelain-stamp.webp",
+          "detail": "flowers/01-garden-rose/porcelain-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tulip",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Ivory",
+          "color": "#ecdbb9",
+          "model": "flowers/02-tulip/ivory.glb",
+          "stem": "flowers/02-tulip/ivory-stem.webp",
+          "stamp": "flowers/02-tulip/ivory-stamp.webp",
+          "detail": "flowers/02-tulip/ivory-detail.webp"
+        },
+        {
+          "shade": "Apricot",
+          "color": "#e4a77e",
+          "model": "flowers/02-tulip/apricot.glb",
+          "stem": "flowers/02-tulip/apricot-stem.webp",
+          "stamp": "flowers/02-tulip/apricot-stamp.webp",
+          "detail": "flowers/02-tulip/apricot-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ranunculus",
+      "priceUSD": 6,
+      "variants": [
+        {
+          "shade": "Peach",
+          "color": "#e7ac82",
+          "model": "flowers/03-ranunculus/peach.glb",
+          "stem": "flowers/03-ranunculus/peach-stem.webp",
+          "stamp": "flowers/03-ranunculus/peach-stamp.webp",
+          "detail": "flowers/03-ranunculus/peach-detail.webp"
+        },
+        {
+          "shade": "Buttercream",
+          "color": "#e5d3a4",
+          "model": "flowers/03-ranunculus/buttercream.glb",
+          "stem": "flowers/03-ranunculus/buttercream-stem.webp",
+          "stamp": "flowers/03-ranunculus/buttercream-stamp.webp",
+          "detail": "flowers/03-ranunculus/buttercream-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Lisianthus",
+      "priceUSD": 7,
+      "variants": [
+        {
+          "shade": "Lilac",
+          "color": "#b69fc8",
+          "model": "flowers/04-lisianthus/lilac.glb",
+          "stem": "flowers/04-lisianthus/lilac-stem.webp",
+          "stamp": "flowers/04-lisianthus/lilac-stamp.webp",
+          "detail": "flowers/04-lisianthus/lilac-detail.webp"
+        },
+        {
+          "shade": "Dusty Pink",
+          "color": "#d3b6bd",
+          "model": "flowers/04-lisianthus/dusty-pink.glb",
+          "stem": "flowers/04-lisianthus/dusty-pink-stem.webp",
+          "stamp": "flowers/04-lisianthus/dusty-pink-stamp.webp",
+          "detail": "flowers/04-lisianthus/dusty-pink-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Anemone",
+      "priceUSD": 6,
+      "variants": [
+        {
+          "shade": "Chalk",
+          "color": "#e9e1d2",
+          "model": "flowers/05-anemone/chalk.glb",
+          "stem": "flowers/05-anemone/chalk-stem.webp",
+          "stamp": "flowers/05-anemone/chalk-stamp.webp",
+          "detail": "flowers/05-anemone/chalk-detail.webp"
+        },
+        {
+          "shade": "Mauve",
+          "color": "#b89eb2",
+          "model": "flowers/05-anemone/mauve.glb",
+          "stem": "flowers/05-anemone/mauve-stem.webp",
+          "stamp": "flowers/05-anemone/mauve-stamp.webp",
+          "detail": "flowers/05-anemone/mauve-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Hydrangea",
+      "priceUSD": 8,
+      "variants": [
+        {
+          "shade": "Powder Blue",
+          "color": "#a6bad5",
+          "model": "flowers/06-hydrangea/powder-blue.glb",
+          "stem": "flowers/06-hydrangea/powder-blue-stem.webp",
+          "stamp": "flowers/06-hydrangea/powder-blue-stamp.webp",
+          "detail": "flowers/06-hydrangea/powder-blue-detail.webp"
+        },
+        {
+          "shade": "Pistachio",
+          "color": "#c7cbb0",
+          "model": "flowers/06-hydrangea/pistachio.glb",
+          "stem": "flowers/06-hydrangea/pistachio-stem.webp",
+          "stamp": "flowers/06-hydrangea/pistachio-stamp.webp",
+          "detail": "flowers/06-hydrangea/pistachio-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Delphinium",
+      "priceUSD": 7,
+      "variants": [
+        {
+          "shade": "Lavender",
+          "color": "#a596bc",
+          "model": "flowers/07-delphinium/lavender.glb",
+          "stem": "flowers/07-delphinium/lavender-stem.webp",
+          "stamp": "flowers/07-delphinium/lavender-stamp.webp",
+          "detail": "flowers/07-delphinium/lavender-detail.webp"
+        },
+        {
+          "shade": "Sky",
+          "color": "#98b4cd",
+          "model": "flowers/07-delphinium/sky.glb",
+          "stem": "flowers/07-delphinium/sky-stem.webp",
+          "stamp": "flowers/07-delphinium/sky-stamp.webp",
+          "detail": "flowers/07-delphinium/sky-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Chamomile",
+      "priceUSD": 4,
+      "variants": [
+        {
+          "shade": "Cream",
+          "color": "#eadfca",
+          "model": "flowers/08-chamomile/cream.glb",
+          "stem": "flowers/08-chamomile/cream-stem.webp",
+          "stamp": "flowers/08-chamomile/cream-stamp.webp",
+          "detail": "flowers/08-chamomile/cream-detail.webp"
+        },
+        {
+          "shade": "Lemon",
+          "color": "#edda99",
+          "model": "flowers/08-chamomile/lemon.glb",
+          "stem": "flowers/08-chamomile/lemon-stem.webp",
+          "stamp": "flowers/08-chamomile/lemon-stamp.webp",
+          "detail": "flowers/08-chamomile/lemon-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Cosmos",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Rosewater",
+          "color": "#d3a4aa",
+          "model": "flowers/09-cosmos/rosewater.glb",
+          "stem": "flowers/09-cosmos/rosewater-stem.webp",
+          "stamp": "flowers/09-cosmos/rosewater-stamp.webp",
+          "detail": "flowers/09-cosmos/rosewater-detail.webp"
+        },
+        {
+          "shade": "Claret",
+          "color": "#a36c7d",
+          "model": "flowers/09-cosmos/claret.glb",
+          "stem": "flowers/09-cosmos/claret-stem.webp",
+          "stamp": "flowers/09-cosmos/claret-stamp.webp",
+          "detail": "flowers/09-cosmos/claret-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Cornflower",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Cornflower",
+          "color": "#8a9fc6",
+          "model": "flowers/10-cornflower/cornflower.glb",
+          "stem": "flowers/10-cornflower/cornflower-stem.webp",
+          "stamp": "flowers/10-cornflower/cornflower-stamp.webp",
+          "detail": "flowers/10-cornflower/cornflower-detail.webp"
+        },
+        {
+          "shade": "Milk",
+          "color": "#dfd9cf",
+          "model": "flowers/10-cornflower/milk.glb",
+          "stem": "flowers/10-cornflower/milk-stem.webp",
+          "stamp": "flowers/10-cornflower/milk-stamp.webp",
+          "detail": "flowers/10-cornflower/milk-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Snowdrop",
+      "priceUSD": 4,
+      "variants": [
+        {
+          "shade": "Porcelain",
+          "color": "#e1e1d1",
+          "model": "flowers/11-snowdrop/porcelain.glb",
+          "stem": "flowers/11-snowdrop/porcelain-stem.webp",
+          "stamp": "flowers/11-snowdrop/porcelain-stamp.webp",
+          "detail": "flowers/11-snowdrop/porcelain-detail.webp"
+        },
+        {
+          "shade": "Pearl",
+          "color": "#d1d9c1",
+          "model": "flowers/11-snowdrop/pearl.glb",
+          "stem": "flowers/11-snowdrop/pearl-stem.webp",
+          "stamp": "flowers/11-snowdrop/pearl-stamp.webp",
+          "detail": "flowers/11-snowdrop/pearl-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Iceland Poppy",
+      "priceUSD": 6,
+      "variants": [
+        {
+          "shade": "Apricot",
+          "color": "#e8b487",
+          "model": "flowers/12-iceland-poppy/apricot.glb",
+          "stem": "flowers/12-iceland-poppy/apricot-stem.webp",
+          "stamp": "flowers/12-iceland-poppy/apricot-stamp.webp",
+          "detail": "flowers/12-iceland-poppy/apricot-detail.webp"
+        },
+        {
+          "shade": "Shell",
+          "color": "#dca8a2",
+          "model": "flowers/12-iceland-poppy/shell.glb",
+          "stem": "flowers/12-iceland-poppy/shell-stem.webp",
+          "stamp": "flowers/12-iceland-poppy/shell-stamp.webp",
+          "detail": "flowers/12-iceland-poppy/shell-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Freesia",
+      "priceUSD": 6,
+      "variants": [
+        {
+          "shade": "Butter",
+          "color": "#e9ce89",
+          "model": "flowers/13-freesia/butter.glb",
+          "stem": "flowers/13-freesia/butter-stem.webp",
+          "stamp": "flowers/13-freesia/butter-stamp.webp",
+          "detail": "flowers/13-freesia/butter-detail.webp"
+        },
+        {
+          "shade": "Lilac",
+          "color": "#b6a2c5",
+          "model": "flowers/13-freesia/lilac.glb",
+          "stem": "flowers/13-freesia/lilac-stem.webp",
+          "stamp": "flowers/13-freesia/lilac-stamp.webp",
+          "detail": "flowers/13-freesia/lilac-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Sweet Pea",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Sweet Pea",
+          "color": "#ccb0c5",
+          "model": "flowers/14-sweet-pea/sweet-pea.glb",
+          "stem": "flowers/14-sweet-pea/sweet-pea-stem.webp",
+          "stamp": "flowers/14-sweet-pea/sweet-pea-stamp.webp",
+          "detail": "flowers/14-sweet-pea/sweet-pea-detail.webp"
+        },
+        {
+          "shade": "Petal",
+          "color": "#e0b8b0",
+          "model": "flowers/14-sweet-pea/petal.glb",
+          "stem": "flowers/14-sweet-pea/petal-stem.webp",
+          "stamp": "flowers/14-sweet-pea/petal-stamp.webp",
+          "detail": "flowers/14-sweet-pea/petal-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Scabiosa",
+      "priceUSD": 7,
+      "variants": [
+        {
+          "shade": "Heather",
+          "color": "#a89aba",
+          "model": "flowers/15-scabiosa/heather.glb",
+          "stem": "flowers/15-scabiosa/heather-stem.webp",
+          "stamp": "flowers/15-scabiosa/heather-stamp.webp",
+          "detail": "flowers/15-scabiosa/heather-detail.webp"
+        },
+        {
+          "shade": "Vanilla",
+          "color": "#dad0ad",
+          "model": "flowers/15-scabiosa/vanilla.glb",
+          "stem": "flowers/15-scabiosa/vanilla-stem.webp",
+          "stamp": "flowers/15-scabiosa/vanilla-stamp.webp",
+          "detail": "flowers/15-scabiosa/vanilla-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Grape Hyacinth",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Periwinkle",
+          "color": "#929bbf",
+          "model": "flowers/16-grape-hyacinth/periwinkle.glb",
+          "stem": "flowers/16-grape-hyacinth/periwinkle-stem.webp",
+          "stamp": "flowers/16-grape-hyacinth/periwinkle-stamp.webp",
+          "detail": "flowers/16-grape-hyacinth/periwinkle-detail.webp"
+        },
+        {
+          "shade": "Ice",
+          "color": "#bdcfdd",
+          "model": "flowers/16-grape-hyacinth/ice.glb",
+          "stem": "flowers/16-grape-hyacinth/ice-stem.webp",
+          "stamp": "flowers/16-grape-hyacinth/ice-stamp.webp",
+          "detail": "flowers/16-grape-hyacinth/ice-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Daffodil",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Primrose",
+          "color": "#eddb9a",
+          "model": "flowers/17-daffodil/primrose.glb",
+          "stem": "flowers/17-daffodil/primrose-stem.webp",
+          "stamp": "flowers/17-daffodil/primrose-stamp.webp",
+          "detail": "flowers/17-daffodil/primrose-detail.webp"
+        },
+        {
+          "shade": "Ivory",
+          "color": "#ede1c2",
+          "model": "flowers/17-daffodil/ivory.glb",
+          "stem": "flowers/17-daffodil/ivory-stem.webp",
+          "stamp": "flowers/17-daffodil/ivory-stamp.webp",
+          "detail": "flowers/17-daffodil/ivory-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Starflower",
+      "priceUSD": 4,
+      "variants": [
+        {
+          "shade": "Mist",
+          "color": "#b8c3d5",
+          "model": "flowers/18-starflower/mist.glb",
+          "stem": "flowers/18-starflower/mist-stem.webp",
+          "stamp": "flowers/18-starflower/mist-stamp.webp",
+          "detail": "flowers/18-starflower/mist-detail.webp"
+        },
+        {
+          "shade": "Chalk",
+          "color": "#e6e0d1",
+          "model": "flowers/18-starflower/chalk.glb",
+          "stem": "flowers/18-starflower/chalk-stem.webp",
+          "stamp": "flowers/18-starflower/chalk-stamp.webp",
+          "detail": "flowers/18-starflower/chalk-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Carnation",
+      "priceUSD": 6,
+      "variants": [
+        {
+          "shade": "Blush",
+          "color": "#d8b3b3",
+          "model": "flowers/19-carnation/blush.glb",
+          "stem": "flowers/19-carnation/blush-stem.webp",
+          "stamp": "flowers/19-carnation/blush-stamp.webp",
+          "detail": "flowers/19-carnation/blush-detail.webp"
+        },
+        {
+          "shade": "Carnelian",
+          "color": "#bb8997",
+          "model": "flowers/19-carnation/carnelian.glb",
+          "stem": "flowers/19-carnation/carnelian-stem.webp",
+          "stamp": "flowers/19-carnation/carnelian-stamp.webp",
+          "detail": "flowers/19-carnation/carnelian-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Gerbera",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Honey",
+          "color": "#ddb782",
+          "model": "flowers/20-gerbera/honey.glb",
+          "stem": "flowers/20-gerbera/honey-stem.webp",
+          "stamp": "flowers/20-gerbera/honey-stamp.webp",
+          "detail": "flowers/20-gerbera/honey-detail.webp"
+        },
+        {
+          "shade": "Peach",
+          "color": "#daa396",
+          "model": "flowers/20-gerbera/peach.glb",
+          "stem": "flowers/20-gerbera/peach-stem.webp",
+          "stamp": "flowers/20-gerbera/peach-stamp.webp",
+          "detail": "flowers/20-gerbera/peach-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Lavender",
+      "priceUSD": 4,
+      "variants": [
+        {
+          "shade": "Lavender",
+          "color": "#a49bb8",
+          "model": "flowers/21-lavender/lavender.glb",
+          "stem": "flowers/21-lavender/lavender-stem.webp",
+          "stamp": "flowers/21-lavender/lavender-stamp.webp",
+          "detail": "flowers/21-lavender/lavender-detail.webp"
+        },
+        {
+          "shade": "Silver Lilac",
+          "color": "#c8bccb",
+          "model": "flowers/21-lavender/silver-lilac.glb",
+          "stem": "flowers/21-lavender/silver-lilac-stem.webp",
+          "stamp": "flowers/21-lavender/silver-lilac-stamp.webp",
+          "detail": "flowers/21-lavender/silver-lilac-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Bluebell",
+      "priceUSD": 5,
+      "variants": [
+        {
+          "shade": "Hyacinth",
+          "color": "#9eafd0",
+          "model": "flowers/22-bluebell/hyacinth.glb",
+          "stem": "flowers/22-bluebell/hyacinth-stem.webp",
+          "stamp": "flowers/22-bluebell/hyacinth-stamp.webp",
+          "detail": "flowers/22-bluebell/hyacinth-detail.webp"
+        },
+        {
+          "shade": "Porcelain",
+          "color": "#e4dfd0",
+          "model": "flowers/22-bluebell/porcelain.glb",
+          "stem": "flowers/22-bluebell/porcelain-stem.webp",
+          "stamp": "flowers/22-bluebell/porcelain-stamp.webp",
+          "detail": "flowers/22-bluebell/porcelain-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Dahlia",
+      "priceUSD": 7,
+      "variants": [
+        {
+          "shade": "Tea Rose",
+          "color": "#cca19d",
+          "model": "flowers/23-dahlia/tea-rose.glb",
+          "stem": "flowers/23-dahlia/tea-rose-stem.webp",
+          "stamp": "flowers/23-dahlia/tea-rose-stamp.webp",
+          "detail": "flowers/23-dahlia/tea-rose-detail.webp"
+        },
+        {
+          "shade": "Buttercream",
+          "color": "#e9dabd",
+          "model": "flowers/23-dahlia/buttercream.glb",
+          "stem": "flowers/23-dahlia/buttercream-stem.webp",
+          "stamp": "flowers/23-dahlia/buttercream-stamp.webp",
+          "detail": "flowers/23-dahlia/buttercream-detail.webp"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Foxglove",
+      "priceUSD": 6,
+      "variants": [
+        {
+          "shade": "Foxglove",
+          "color": "#c5a4b6",
+          "model": "flowers/24-foxglove/foxglove.glb",
+          "stem": "flowers/24-foxglove/foxglove-stem.webp",
+          "stamp": "flowers/24-foxglove/foxglove-stamp.webp",
+          "detail": "flowers/24-foxglove/foxglove-detail.webp"
+        },
+        {
+          "shade": "Linen",
+          "color": "#e5dacc",
+          "model": "flowers/24-foxglove/linen.glb",
+          "stem": "flowers/24-foxglove/linen-stem.webp",
+          "stamp": "flowers/24-foxglove/linen-stamp.webp",
+          "detail": "flowers/24-foxglove/linen-detail.webp"
+        }
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "name": "Morning Dew",
+      "stems": [
+        {
+          "id": 2,
+          "shade": "Ivory"
+        },
+        {
+          "id": 5,
+          "shade": "Chalk"
+        },
+        {
+          "id": 8,
+          "shade": "Cream"
+        },
+        {
+          "id": 11,
+          "shade": "Porcelain"
+        },
+        {
+          "id": 13,
+          "shade": "Butter"
+        },
+        {
+          "id": 18,
+          "shade": "Mist"
+        },
+        {
+          "id": 22,
+          "shade": "Hyacinth"
+        },
+        {
+          "id": 8,
+          "shade": "Cream"
+        }
+      ]
+    },
+    {
+      "name": "Blush Note",
+      "stems": [
+        {
+          "id": 1,
+          "shade": "Shell Pink"
+        },
+        {
+          "id": 2,
+          "shade": "Ivory"
+        },
+        {
+          "id": 3,
+          "shade": "Peach"
+        },
+        {
+          "id": 4,
+          "shade": "Lilac"
+        },
+        {
+          "id": 5,
+          "shade": "Chalk"
+        },
+        {
+          "id": 6,
+          "shade": "Powder Blue"
+        },
+        {
+          "id": 7,
+          "shade": "Lavender"
+        },
+        {
+          "id": 8,
+          "shade": "Cream"
+        }
+      ]
+    },
+    {
+      "name": "Blue Hour",
+      "stems": [
+        {
+          "id": 6,
+          "shade": "Powder Blue"
+        },
+        {
+          "id": 7,
+          "shade": "Lavender"
+        },
+        {
+          "id": 10,
+          "shade": "Cornflower"
+        },
+        {
+          "id": 16,
+          "shade": "Periwinkle"
+        },
+        {
+          "id": 21,
+          "shade": "Lavender"
+        },
+        {
+          "id": 22,
+          "shade": "Hyacinth"
+        },
+        {
+          "id": 5,
+          "shade": "Chalk"
+        },
+        {
+          "id": 18,
+          "shade": "Mist"
+        }
+      ]
+    },
+    {
+      "name": "Wild Meadow",
+      "stems": [
+        {
+          "id": 9,
+          "shade": "Claret"
+        },
+        {
+          "id": 12,
+          "shade": "Apricot"
+        },
+        {
+          "id": 15,
+          "shade": "Heather"
+        },
+        {
+          "id": 17,
+          "shade": "Primrose"
+        },
+        {
+          "id": 8,
+          "shade": "Cream"
+        },
+        {
+          "id": 14,
+          "shade": "Petal"
+        },
+        {
+          "id": 10,
+          "shade": "Cornflower"
+        },
+        {
+          "id": 24,
+          "shade": "Foxglove"
+        }
+      ]
+    }
+  ]
+}

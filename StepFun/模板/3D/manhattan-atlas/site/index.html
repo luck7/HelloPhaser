@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#201c27"><meta name="description" content="An illustrated, interactive Manhattan field atlas. Move through the skyline, change the light, and discover five places along the island.">
+<title>Manhattan — Borough Atlas</title>
+<link rel="icon" href="ui/favicon.svg"><link rel="stylesheet" href="ui/style.css">
+
+</head>
+<body>
+<header><a class="brand" href="#skyline" aria-label="Borough Atlas, home"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Borough Atlas</a><nav><a href="#skyline" data-key="skyline">Skyline</a><a href="#atlas" data-key="atlas">Field atlas</a></nav><div class="headright"><span class="nyclock">NYC <time id="nyclock"></time></span><button id="lang" aria-label="切换到中文">中文</button></div></header>
+<main>
+<section id="skyline" aria-label="Interactive Manhattan skyline"><div class="sticky">
+<div class="picture"><canvas id="city" role="img" aria-label="Illustrated Manhattan skyline with a suspension bridge, glass towers, and sunset over the East River"></canvas>
+<div class="hero-copy"><div class="hero-kicker"><span></span><b data-key="kicker">NEW YORK CITY · FIELD ATLAS</b><span></span></div><h1 aria-label="Manhattan"><span class="masthead-word" aria-hidden="true"><i style="--order:0">M</i><i style="--order:1">a</i><i style="--order:2">n</i><i style="--order:3">h</i><i style="--order:4">a</i><i style="--order:5">t</i><i style="--order:6">t</i><i style="--order:7">a</i><i style="--order:8">n</i><i style="--order:9">.</i></span></h1><p data-key="subtitle">An island between two rivers.</p></div>
+<span class="plate-label mono"><i></i><span data-key="plate">PANORAMIC STUDY</span></span><span class="coords mono">40°47′ N   73°58′ W</span>
+</div><div class="console"><a href="#atlas" class="explore"><span class="compass" aria-hidden="true">✥</span><span data-key="explore">Explore the atlas</span></a><div class="scroll-hint"><i></i><span data-key="scroll">Scroll through the skyline</span></div><div class="light"><button id="playlight" type="button" aria-label="Play dusk to night">▷</button><span class="lightlabel" data-key="light">Sky light</span><input id="light" type="range" min="0" max="100" value="0" aria-label="Sky light, afternoon to night"><output for="light" id="lighttime">18:00</output></div></div>
+</div></section>
+<section id="atlas" class="atlas"><div class="atlas-heading"><div><div class="eyebrow" data-key="atlasKicker">THE ISLAND / SOUTH TO NORTH</div><h2 data-key="title">The field atlas<span>.</span></h2></div><p data-key="intro">Five stops along the island. Pick a place to look closer.</p></div>
+<div class="atlas-grid"><div class="stop-list" id="stops" role="group" aria-label="Select a place"></div><article id="selected" class="selected"><button id="enter-district" class="plate" type="button"><canvas id="district" role="img"></canvas><span id="tag" class="plate-tag mono"></span><span class="enter-pill"><span class="portal-symbol" aria-hidden="true">◇</span><span id="enter-label">Walk inside</span></span></button><div class="card-body"><div><div id="category" class="eyebrow"></div><h3 id="place"></h3></div><button id="notes" class="notes" data-key="read">Field notes</button></div><p id="summary"></p></article></div></section>
+</main><footer><span>Borough Atlas <em>/</em> New York City</span><a href="#skyline" data-key="back">Back to skyline</a></footer>
+<dialog id="dialog"><div class="dialog-bar"><span class="eyebrow" data-key="read">Field notes</span><button id="close" aria-label="Close">×</button></div><div id="note-content"></div><div class="note-nav"><button id="prev"></button><button id="next"></button></div></dialog>
+<dialog id="walk" aria-labelledby="walk-name"><canvas id="walk-view" tabindex="0"></canvas><div class="walk-head"><div id="walk-name"></div><button type="button" id="walk-exit">Back to atlas</button></div><div class="walk-foot"><p id="walk-help"></p><button type="button" id="walk-reset">Return to entrance</button></div><div id="walk-pad"><span id="pad-knob"></span></div></dialog>
+<script src="runtime/scene.js"></script>
+<script src="runtime/evening.js"></script>
+<script src="runtime/blocks.js"></script>
+<script src="runtime/materials.js"></script>
+<script src="runtime/render3d.js"></script>
+<script src="runtime/walk.js"></script>
+<script src="runtime/app.js"></script>
+</body></html>

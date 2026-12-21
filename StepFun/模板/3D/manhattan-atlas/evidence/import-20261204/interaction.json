@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "animated sky play/pause",
+    "all five districts enter/move/reset/exit",
+    "field notes dialog",
+    "English/Chinese switch",
+    "mobile district and Escape exit"
+  ],
+  "errors": []
+}

@@ -1,0 +1,11 @@
+{
+  "engine": "Chromium / SwiftShader",
+  "ready": true,
+  "load_ms": 1778,
+  "quality_mode": "procedural-low",
+  "fps_headless": 59.81,
+  "reader_last": "08 / 08",
+  "console_errors": [],
+  "http_errors": [],
+  "external_requests": []
+}
